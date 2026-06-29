@@ -1,0 +1,25 @@
+<resources>
+    <string name="app_name">OM TRACKER</string>
+    <string name="choose_role">Choose Your Role</string>
+    <string name="role_warning">This cannot be changed later</string>
+    <string name="i_am_parent">I am a Parent</string>
+    <string name="i_am_child">I am a Child</string>
+    <string name="connect_family">Connect Your Family</string>
+    <string name="share_code">Share this code with your child:</string>
+    <string name="generate_code">Generate New Code</string>
+    <string name="continue_to_dashboard">Continue to Dashboard</string>
+    <string name="share_code_btn">Share Code</string>
+    <string name="share_code_text">My family pairing code is: %1$s</string>
+    <string name="enter_code_hint">Enter the code from your parent\'s app:</string>
+    <string name="join_family">Connect to Parent</string>
+    <string name="code_hint">6-Digit Code</string>
+    <string name="welcome_message">Welcome %1$s</string>
+    <string name="code_generated">Code generated successfully!</string>
+    <string name="error_prefix">Error: %1$s</string>
+    <string name="enter_6_digits">Please enter 6-digit code</string>
+    <string name="connected_success">Connected successfully!</string>
+    <string name="failed_connect">Failed to connect: %1$s</string>
+    <string name="view_on_map">View Child on Map</string>
+    <string name="child_online">Child is Online</string>
+    <string name="last_updated">Last updated: %1$s</string>
+</resources>

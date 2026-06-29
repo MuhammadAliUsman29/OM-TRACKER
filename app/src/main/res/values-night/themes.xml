@@ -1,0 +1,10 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.OMTRACKER" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <item name="colorPrimary">#FF8A65</item> <!-- Lighter Deep Orange for Dark Mode -->
+        <item name="colorOnPrimary">#3E2723</item>
+        <item name="colorSecondary">#FFE082</item> <!-- Lighter Amber for Dark Mode -->
+        <item name="colorOnSecondary">#3E2723</item>
+    </style>
+</resources>

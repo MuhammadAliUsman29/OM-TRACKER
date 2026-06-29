@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <!-- Warm Palette -->
+    <color name="primary">#FF5722</color>
+    <color name="primary_variant">#E64A19</color>
+    <color name="on_primary">#FFFFFF</color>
+
+    <color name="secondary">#FFC107</color>
+    <color name="secondary_variant">#FFA000</color>
+    <color name="on_secondary">#000000</color>
+
+    <color name="background">#FFFBF7</color>
+    <color name="on_background">#1C1B1F</color>
+    <color name="surface">#FFFBF7</color>
+    <color name="on_surface">#1C1B1F</color>
+</resources>

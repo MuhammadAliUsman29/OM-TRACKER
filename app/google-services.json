@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "952868125826",
+    "project_id": "tracking1-7d127",
+    "storage_bucket": "tracking1-7d127.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:952868125826:android:76eb4872f8211ab737089b",
+        "android_client_info": {
+          "package_name": "com.example.omtracker"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyD_egmZqkvDlqWlW9-Tlvz9wcPUdMdvqsc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
